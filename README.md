@@ -46,7 +46,10 @@ I don’t want to limit myself to just Salesforce or embedded development —  I
 - 🔨 Building IoT projects daily  
 - 📚 Learning new technologies  
 - 💼 Actively looking for job opportunities  
-- 🤝 Open to collaboration and interesting projects  
+- 🤝 Open to collaboration and interesting projects
+
+## Contact
+email: szymanskibartosz104@gmail.com
 
 
 
